@@ -1,0 +1,38 @@
+name: webrtc_video_call
+description: A WebRTC video call application with SignalR signaling for Android, iOS, and Web.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # SignalR client
+  signalr_netcore: ^1.0.0
+  
+  # WebRTC - use latest compatible version
+  flutter_webrtc: ^0.11.7
+  
+  # Permissions
+  permission_handler: ^11.3.0
+  
+  # State management
+  provider: ^6.1.1
+  
+  # UI
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  # Assets (if needed)
+  # assets:
+  #   - assets/images/
